@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_aperturacierre"
+            android:icon="@android:drawable/editbox_background"
+            android:title="@string/menu_apertura_cierre" />
+        <item
+            android:id="@+id/nav_arqueo"
+            android:icon="@android:drawable/editbox_background"
+            android:title="@string/menu_arqueo" />
+        <item
+            android:id="@+id/nav_caja"
+            android:icon="@android:drawable/editbox_background"
+            android:title="@string/menu_caja" />
+        <item
+            android:id="@+id/nav_ciudad"
+            android:icon="@android:drawable/editbox_background"
+            android:title="@string/menu_ciudad" />
+        <item
+            android:id="@+id/nav_pais"
+            android:icon="@android:drawable/editbox_background"
+            android:title="@string/menu_pais" />
+        <item
+            android:id="@+id/nav_sucursal"
+            android:icon="@android:drawable/editbox_background"
+            android:title="@string/menu_sucursal" />
+        <item
+            android:id="@+id/nav_usuario"
+            android:icon="@android:drawable/editbox_background"
+            android:title="@string/menu_usuario" />
+        <item
+            android:id="@+id/nav_salir"
+            android:icon="@android:drawable/editbox_background"
+            android:title="@string/menu_salir" />
+    </group>
+</menu>
